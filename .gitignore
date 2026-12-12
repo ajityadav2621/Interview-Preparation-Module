@@ -1,2 +1,22 @@
 .idea/
 .kilo/
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+AGENTS.md
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Attachments / generated documents are not source material
+*.pdf
+
+# Local PDF tooling — not part of the published docs
+/PDF-Merge-Numbering/
