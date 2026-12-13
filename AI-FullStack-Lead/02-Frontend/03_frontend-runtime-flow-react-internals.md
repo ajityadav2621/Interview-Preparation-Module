@@ -104,7 +104,7 @@ sequenceDiagram
   R->>Q: useState → walk queue → new state "hello"
   R->>R: diff new JSX vs old (reconcile)
   R->>C: effect list: update input value
-  C->>B: mutate DOM; run useLayoutEffect
+  C->>B: mutate DOM, run useLayoutEffect
   B->>B: paint
   B->>E: run useEffect cleanups (old) then effects (new) if deps changed
 ```
@@ -360,7 +360,7 @@ sequenceDiagram
   Net-->>Hook: done event
   Hook->>Store: status="done", citations, usage
   User->>Input: clicks Stop (alternative path)
-  Input->>Hook: ctrl.abort() → fetch rejects AbortError → status="idle"; server cancels LLM call
+  Input->>Hook: ctrl.abort() → fetch rejects AbortError → status="idle" — server cancels LLM call
 ```
 What the interviewer wants to hear: **one render per frame not per token**, only the streaming message re-renders, cancellation propagates to the server, state machine for status, cleanup on unmount.
 

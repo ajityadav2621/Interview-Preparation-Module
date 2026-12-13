@@ -117,7 +117,7 @@ sequenceDiagram
   participant EV as Eval sampler (consumer group evals)
   participant DLQ as conversation.events.DLQ
 
-  CV->>DB: BEGIN; INSERT message; INSERT outbox(event MessageCompleted); COMMIT
+  CV->>DB: BEGIN, INSERT message, INSERT outbox(event MessageCompleted), COMMIT
   OB->>DB: read WAL (CDC)
   OB->>K: produce (idempotent producer, acks=all)
   par fan-out to independent consumer groups

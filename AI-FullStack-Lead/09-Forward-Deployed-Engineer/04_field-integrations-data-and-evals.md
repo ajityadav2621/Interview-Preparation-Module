@@ -57,7 +57,7 @@ flowchart TD
   CHUNK --> EMB[Embed in batches]
   EMB --> IDX[(Vector + keyword index)]
   IDX --> SMOKE[Retrieval smoke eval on 30 known questions]
-  SMOKE --> GATE2{Recall@10 ≥ target?}
+  SMOKE --> GATE2{"Recall@10 ≥ target?"}
   GATE2 -- no --> TUNE[Tune parsing/chunking/hybrid]
   TUNE --> PARSE
   GATE2 -- yes --> READY[Ready for app]

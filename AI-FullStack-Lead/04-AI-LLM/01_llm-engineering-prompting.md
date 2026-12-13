@@ -130,7 +130,7 @@ sequenceDiagram
   G->>RTR: resolve alias "smart" → [A:large, B:large, A:small] by health, cost, region
   G->>P1: stream request (timeout TTFT 3s)
   P1-->>G: 429 Retry-After 2
-  G->>G: breaker A failure++ ; failover
+  G->>G: breaker A failure++, failover
   G->>P2: stream request
   P2-->>G: tokens…
   G-->>O: tokens… (normalized event format)

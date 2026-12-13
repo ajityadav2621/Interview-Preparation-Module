@@ -191,7 +191,7 @@ flowchart LR
   SVC --> JPA[Repository → Hibernate → HikariCP connection]
   SVC --> PX
   PX --> CONV[HttpMessageConverter: Jackson → JSON]
-  CONV --> ADV[@ControllerAdvice for exceptions]
+  CONV --> ADV["@ControllerAdvice for exceptions"]
 ```
 `@Transactional` works through the **proxy**: calling another `@Transactional` method on `this` bypasses the proxy → no new transaction (self-invocation pitfall).
 
