@@ -10,17 +10,27 @@
 flowchart LR
   A["01 Roles<br/>what the industry expects"] --> B["02 Browser<br/>rendering + event loop"]
   B --> C["03 JS + TS core"]
-  C --> D["04 React internals"]
-  D --> E["05 Rendering strategies<br/>Next.js, RSC, streaming"]
+  C --> C2["14 JS deep dive<br/>15 async + promises<br/>18 TypeScript deep dive"]
+  C2 --> D["04 React internals"]
+  D --> D2["17 React deep dive<br/>rendering, hooks, data flow"]
+  D2 --> E["05 Rendering strategies<br/>Next.js, RSC, streaming"]
   E --> F["06 State + data fetching"]
-  F --> G["07 UI/UX, design systems,<br/>accessibility"]
+  F --> F2["16 API integration<br/>end-to-end"]
+  F2 --> G["07 UI/UX, design systems,<br/>accessibility"]
   G --> H["08 Performance<br/>Core Web Vitals"]
   H --> I["09 Frontend system design<br/>+ architecture"]
-  I --> J["10 Security, testing,<br/>observability"]
+  I --> I2["19 Application architecture<br/>+ feature delivery"]
+  I2 --> J["10 Security, testing,<br/>observability"]
   J --> K["11 AI / LLM frontend UX"]
   K --> L["12 Interview playbook"]
   L --> M["13 Coding questions<br/>every skillset"]
 ```
+
+**How to read the folder**
+
+- **01 → 13** is the core path. Read it once end to end.
+- **14 → 19** are deep dives. Read them next to the core note they expand: 14/15/18 with 03, 17 with 04, 16 with 06, and 19 after 09.
+- The deep dives are the "why" behind the summary notes: mental models, internals, production failure modes and end-to-end flows.
 
 | # | File | You should be able to… |
 |---|------|------------------------|
@@ -37,6 +47,12 @@ flowchart LR
 | 11 | [AI / LLM frontend UX](11_ai-llm-frontend-ux.md) | Build streaming chat, citations for RAG, tool-call UIs |
 | 12 | [Interview playbook](12_interview-playbook.md) | Answer any question with a clear, senior structure |
 | 13 | [Coding questions — every skillset](13_coding-questions-all-skillsets.md) | Solve JS polyfills, TS types, React hooks/components, CSS, a11y, performance and machine-coding tasks |
+| 14 | [JavaScript deep dive](14_javascript-deep-dive.md) | Explain execution contexts, closures, prototypes, copies, coercion, modules, memory and the utilities you will be asked to write |
+| 15 | [Async JavaScript & promises](15_async-javascript-promises.md) | Reason about the event loop, microtasks, promises, cancellation, retries, streams and workers, and debug race conditions |
+| 16 | [API integration end-to-end](16_api-integration-end-to-end.md) | Design the client, auth, CORS/cookies, errors, caching, pagination, optimistic UI, uploads, real-time and telemetry |
+| 17 | [React deep dive](17_react-deep-dive-data-flow.md) | Explain fiber, hook internals, batching, stale closures, effects, context, memoisation, Suspense, RSC, forms and performance |
+| 18 | [TypeScript deep dive](18_typescript-deep-dive.md) | Model domains with unions and generics, write utility/conditional types, and type React and API boundaries without `any` |
+| 19 | [Application architecture & delivery](19_frontend-application-architecture.md) | Take a feature from ticket to contract, state ownership, UI states, tests, telemetry, rollout and rollback |
 
 ---
 

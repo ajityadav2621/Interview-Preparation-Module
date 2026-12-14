@@ -2,6 +2,8 @@
 
 > The most common senior mistake is treating **server data** like **client state**. Separate them and most "state management" problems disappear.
 
+**Go deeper:** [16 — API integration end-to-end](16_api-integration-end-to-end.md) · [17 — React deep dive](17_react-deep-dive-data-flow.md) · [19 — Application architecture](19_frontend-application-architecture.md)
+
 ---
 
 ## 1. The four kinds of state

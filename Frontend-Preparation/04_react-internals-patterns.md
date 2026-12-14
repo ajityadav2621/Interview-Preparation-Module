@@ -2,6 +2,8 @@
 
 > Seniors don't just use hooks — they can explain **when React renders, why, and how to stop it rendering when it shouldn't**.
 
+**Go deeper:** [17 — React deep dive](17_react-deep-dive-data-flow.md) · [16 — API integration end-to-end](16_api-integration-end-to-end.md)
+
 ---
 
 ## 1. Mental model in one line

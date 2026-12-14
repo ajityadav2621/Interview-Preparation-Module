@@ -2,6 +2,8 @@
 
 > Interviewers test JS fundamentals to see whether you understand *why* the framework behaves the way it does.
 
+**Go deeper:** [14 — JavaScript deep dive](14_javascript-deep-dive.md) · [15 — Async, promises & scheduling](15_async-javascript-promises.md) · [18 — TypeScript deep dive](18_typescript-deep-dive.md)
+
 ---
 
 ## 1. Execution context, scope and closures
